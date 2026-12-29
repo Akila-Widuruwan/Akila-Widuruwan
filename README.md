@@ -79,20 +79,6 @@ Hi, I'm **Akila Widuruwan** — a self-taught full-stack developer from Sri Lank
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Akila-Widuruwan&theme=tokyonight" alt="GitHub profile summary"/>
-
-<img width="100%" src="https://streak-stats.demolab.com?user=Akila-Widuruwan&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-
-<img width="100%" src="assets/activity.svg" alt="Contribution activity chart"/>
-
-</div>
-
----
-
 ## 🐍 Contribution Snake
 
 <div align="center">
