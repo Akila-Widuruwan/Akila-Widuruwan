@@ -87,7 +87,7 @@ Hi, I'm **Akila Widuruwan** — a self-taught full-stack developer from Sri Lank
 
 <img width="100%" src="https://streak-stats.demolab.com?user=Akila-Widuruwan&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Akila-Widuruwan&theme=tokyo-night&hide_border=true&area=true" alt="GitHub activity graph"/>
+<img width="100%" src="assets/activity.svg" alt="Contribution activity chart"/>
 
 </div>
 
